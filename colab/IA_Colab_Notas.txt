@@ -1,0 +1,29 @@
+# Archivo de notas para el proyecto de IA en Google Colab
+
+Este archivo servirá para guardar instrucciones, código y recomendaciones para ejecutar una IA de prueba usando Hugging Face en Google Colab.
+
+---
+
+1. Instalación de dependencias en Colab:
+
+```
+!pip install transformers torch --quiet
+```
+
+2. Ejemplo de uso básico (análisis de sentimientos):
+
+```
+from transformers import pipeline
+classifier = pipeline("sentiment-analysis")
+result = classifier("Me encanta usar inteligencia artificial en mis proyectos.")
+print(result)
+```
+
+3. Recomendaciones:
+- Colab ya tiene soporte para GPU.
+- Puedes cambiar el modelo en el pipeline según la tarea.
+- Para otros modelos, consulta https://huggingface.co/models
+
+---
+
+Agrega aquí tus notas, ideas o código adicional.
